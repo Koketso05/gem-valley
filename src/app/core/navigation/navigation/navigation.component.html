@@ -1,0 +1,6 @@
+<nav class="nav">
+  <a *ngFor="let item of navItems" [routerLink]="item.path" routerLinkActive="active"
+    [routerLinkActiveOptions]="{ exact: item.path === '/' }">
+    {{ item.label }}
+  </a>
+</nav>
