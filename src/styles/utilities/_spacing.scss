@@ -1,0 +1,9 @@
+@use '../design-system' as ds;
+
+.mt-sm { margin-top: ds.$space-sm; }
+.mt-md { margin-top: ds.$space-md; }
+.mt-lg { margin-top: ds.$space-lg; }
+
+.p-sm { padding: ds.$space-sm; }
+.p-md { padding: ds.$space-md; }
+.p-lg { padding: ds.$space-lg; }

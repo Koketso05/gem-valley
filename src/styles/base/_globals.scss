@@ -1,0 +1,16 @@
+@use '../design-system/tokens' as tokens;
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: tokens.$color-bg;
+}
+
+a {
+  color: tokens.$color-primary;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

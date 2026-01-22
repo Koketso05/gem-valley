@@ -1,1 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
+/* Design system */
+@use 'styles/design-system/tokens';
+@use 'styles/design-system/breakpoints';
+
+/* Base */
+@use 'styles/base/reset';
+@use 'styles/base/globals';
+@use 'styles/base/typography';
+
+/* Utilities */
+@use 'styles/utilities/spacing';
+@use 'styles/utilities/text';
+@use 'styles/utilities/layout';
+
+/* Vendors */
+@use 'styles/vendors/bootstrap';

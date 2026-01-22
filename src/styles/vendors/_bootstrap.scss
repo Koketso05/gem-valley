@@ -1,0 +1,6 @@
+@use '../design-system' as ds;
+/* Override BEFORE bootstrap import */
+$primary: ds.$color-primary;
+$secondary: ds.$color-secondary;
+$danger: ds.$color-danger;
+@use 'bootstrap/scss/bootstrap';
